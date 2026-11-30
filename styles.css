@@ -1,0 +1,165 @@
+/* Puzzlegames Studio — the same calm Fog palette and Figtree type as the games. */
+:root {
+  --paper: #e9eef0;
+  --surface: #f4f7f7;
+  --ink: #23313a;
+  --muted: #5c6f7a;
+  --line: #c9d3d6;
+  --good: #3f8571;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #11181b;
+    --surface: #1a2327;
+    --ink: #e4ecee;
+    --muted: #9fb3bd;
+    --line: #2a363b;
+    --good: #6cc0a6;
+    color-scheme: dark;
+  }
+  /* The icons have dark backgrounds; a faint outline keeps their shape on the dark page. */
+  .hero-icons img,
+  .game img {
+    box-shadow: 0 0 0 1px var(--line);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Figtree', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--good);
+  text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline: 2px solid var(--good);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.page {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+/* Header: the studio name, quiet; on inner pages it links home. */
+.site-name {
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Home hero: the three games, large. The one bold thing on the site. */
+.hero {
+  margin: 3.5rem 0 3rem;
+}
+.hero-icons {
+  display: flex;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+  margin-bottom: 2.25rem;
+}
+.hero-icons img {
+  width: clamp(5.5rem, 22vw, 8.5rem);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 24%;
+  display: block;
+}
+.hero h1 {
+  font-weight: 300;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 1rem;
+  max-width: 18ch;
+}
+.hero p {
+  color: var(--muted);
+  margin: 0;
+  max-width: 34rem;
+}
+
+/* The games: plain rows, separated by space and a hairline. */
+.games {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.game {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 0 1.25rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.game img {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 24%;
+  grid-row: span 3;
+}
+.game h2 {
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin: 0;
+}
+.game p {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+}
+.game .status {
+  font-size: 0.9375rem;
+  color: var(--ink);
+}
+
+/* Long-form text (privacy policy). */
+.prose h1 {
+  font-weight: 300;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  line-height: 1.2;
+  margin: 3rem 0 0.5rem;
+}
+.prose .meta {
+  color: var(--muted);
+  margin: 0 0 2rem;
+}
+.prose h2 {
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin: 2rem 0 0.4rem;
+}
+.prose p {
+  margin: 0 0 1rem;
+  max-width: 38rem;
+}
+
+.footer {
+  margin-top: 3.5rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.footer p {
+  margin: 0.25rem 0;
+}
