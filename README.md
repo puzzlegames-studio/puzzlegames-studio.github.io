@@ -7,6 +7,7 @@ The public website of Puzzlegames Studio, served by GitHub Pages at
 | ------------------ | -------------------------------------------------------------------------- |
 | `index.html`       | Home: the studio and its three games                                       |
 | `privacy.html`     | Privacy policy — the URL to paste into each app's Play Console listing     |
+| `terms.html`       | Terms of service — the Terms of Service URL for each app's Play listing   |
 | `styles.css`       | The games' Fog palette and Figtree type, light and dark                    |
 | `assets/`          | App icons (exported from the puzzle-games repo, `docs/brand/out/`)         |
 | `.nojekyll`        | Serve every file exactly as it is (no Jekyll processing)                   |
